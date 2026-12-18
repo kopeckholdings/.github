@@ -7,11 +7,11 @@ We build web and mobile apps and maintain the tools that keep them running. Use 
 | Project | What it does |
 | --- | --- |
 | [DailyNoots](https://github.com/kopeckholdings/dailynoots) | Explains research on nootropics, including side effects and gaps in the evidence. This will be an eventual ecommerce store. |
-| [FrameLog](https://github.com/kopeckholdings/framelog-android) | Tracks movies, TV episodes and upcoming releases. |
+| [FrameLog](https://github.com/kopeckholdings/framelog-android) | Android app. Tracks movies, TV episodes and upcoming releases. |
 | [HelpICrashed.lol](https://github.com/kopeckholdings/maydaylog) | Organizes aviation incident reports and videos by date. |
-| [PropanePulse](https://github.com/kopeckholdings/propanepulse) | Estimates how much propane is left in a tank by analyzing the sound of a tap. |
+| [PropanePulse](https://github.com/kopeckholdings/propanepulse) | Android app. Estimates how much propane is left in a tank by analyzing the sound of a tap. |
 | [SimFinch](https://github.com/kopeckholdings/roam-ready-world-connect) | Helps travelers find eSIM data plans for their destinations. |
-| [Veilark](https://github.com/kopeckholdings/veilark) | Prototypes a dedicated handset for private calls and messages between approved contacts. |
+| [Veilark](https://github.com/kopeckholdings/veilark) | Encrypted cell phone service. Phone calls and messaging between approved contacts. |
 | [WTFlicks](https://github.com/kopeckholdings/wtflicks) | Reviews unconventional films and cult classics. |
 
 ## Company sites and tools
