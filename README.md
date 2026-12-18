@@ -35,3 +35,8 @@ Start with the [operator guide](https://github.com/kopeckholdings/vps-provisione
 - Keep credentials and private keys out of Git. Give each service only the access it needs.
 - Document how to roll back a release. Check service health and logs after each deployment.
 - Automate backups and regularly test that you can restore them.
+
+## Status pages
+
+Here is the [Beszel monitor page](http://dash.kopeckholdings.com:8090/)
+Here is the [UptimeRobot monitor page](https://stats.uptimerobot.com/yYWNjDBWT5)
