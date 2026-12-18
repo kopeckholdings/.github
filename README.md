@@ -20,7 +20,7 @@ We build web and mobile apps and maintain the tools that keep them running. Use 
 | --- | --- |
 | [Kopeck Holdings](https://github.com/kopeckholdings/mainsite) | Hosts the source code for our company website. |
 | [Featurette Production Console](https://github.com/kopeckholdings/featurette-production-console) | Provides a local workspace for video production using the Featurette service. |
-| [Subscriber Signal Keeper](https://github.com/kopeckholdings/subscriber-signal-keeper) | Tracks subscriber payment status and expiration dates for callisto. |
+| [Callisto Member Dashboard](https://github.com/kopeckholdings/subscriber-signal-keeper) | Tracks subscriber payment status and expiration dates for callisto. |
 | [VPS Provisioner](https://github.com/kopeckholdings/vps-provisioner) | Automates Ubuntu server setup, security configuration and website management. |
 
 ## Server setup
